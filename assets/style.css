@@ -108,6 +108,7 @@ blockquote{margin:24px 0;padding:4px 0 4px 20px;border-left:3px solid var(--line
 .footer-grid{display:flex;justify-content:space-between;gap:32px;flex-wrap:wrap}
 .footer-links{display:flex;gap:20px;flex-wrap:wrap;font-size:15px}
 .small{font-size:13.5px;color:#9a9a92;margin-top:26px;max-width:760px}
+.copyright{font-size:13px;color:#7d7d74;margin:14px 0 0}
 
 /* Hamburger: mobile only, desktop keeps the inline nav */
 .menu-btn{display:none;background:none;border:1px solid var(--line);border-radius:6px;width:44px;height:44px;padding:11px 10px;cursor:pointer;flex:none}
@@ -127,6 +128,8 @@ blockquote{margin:24px 0;padding:4px 0 4px 20px;border-left:3px solid var(--line
   .wave svg{height:32px}
   table{font-size:14px}
   .brand{font-size:21px}
+  .footer-links{gap:14px;font-size:13.5px;flex-wrap:nowrap}
+  .site-footer{padding:34px 0 24px}
 }
 @media (prefers-reduced-motion:reduce){
   html{scroll-behavior:auto}
