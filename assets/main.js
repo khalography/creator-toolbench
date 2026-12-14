@@ -12,6 +12,32 @@ document.addEventListener("DOMContentLoaded", function () {
     }
   });
 
+  // Hamburger menu on mobile.
+  var btn = document.querySelector(".menu-btn");
+  var nav = document.getElementById("main-nav");
+  if (btn && nav) {
+    btn.addEventListener("click", function () {
+      var open = nav.classList.toggle("open");
+      btn.setAttribute("aria-expanded", open ? "true" : "false");
+      btn.setAttribute("aria-label", open ? "Close menu" : "Open menu");
+    });
+    nav.querySelectorAll("a").forEach(function (a) {
+      a.addEventListener("click", function () {
+        nav.classList.remove("open");
+        btn.setAttribute("aria-expanded", "false");
+        btn.setAttribute("aria-label", "Open menu");
+      });
+    });
+    document.addEventListener("keydown", function (e) {
+      if (e.key === "Escape" && nav.classList.contains("open")) {
+        nav.classList.remove("open");
+        btn.setAttribute("aria-expanded", "false");
+        btn.setAttribute("aria-label", "Open menu");
+        btn.focus();
+      }
+    });
+  }
+
   // Affiliate link slots are placeholders until real tracking links exist.
   // When a real link replaces a slot, give it rel="sponsored nofollow noopener".
   document.querySelectorAll(".aff-slot").forEach(function (el) {

@@ -1,5 +1,15 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
-  <rect width="512" height="512" rx="112" fill="#6c4cf1"/>
-  <text x="232" y="356" font-family="'Segoe UI', Arial, sans-serif" font-size="320" font-weight="800" fill="#ffffff" text-anchor="middle">C</text>
-  <circle cx="398" cy="356" r="36" fill="#ff6b4a"/>
+  <rect width="512" height="512" rx="96" fill="#171716"/>
+  <rect x="47" y="221" width="22" height="70" rx="11" fill="#ffffff"/>
+  <rect x="83" y="191" width="22" height="130" rx="11" fill="#ffffff"/>
+  <rect x="119" y="151" width="22" height="210" rx="11" fill="#ffffff"/>
+  <rect x="155" y="106" width="22" height="300" rx="11" fill="#ffffff"/>
+  <rect x="191" y="161" width="22" height="190" rx="11" fill="#ffffff"/>
+  <rect x="227" y="126" width="22" height="260" rx="11" fill="#ffffff"/>
+  <rect x="263" y="86" width="22" height="340" rx="11" fill="#d92b20"/>
+  <rect x="299" y="181" width="22" height="150" rx="11" fill="#ffffff"/>
+  <rect x="335" y="141" width="22" height="230" rx="11" fill="#ffffff"/>
+  <rect x="371" y="201" width="22" height="110" rx="11" fill="#ffffff"/>
+  <rect x="407" y="166" width="22" height="180" rx="11" fill="#ffffff"/>
+  <rect x="443" y="216" width="22" height="80" rx="11" fill="#ffffff"/>
 </svg>
