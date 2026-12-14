@@ -2,4 +2,4 @@ User-agent: *
 Allow: /
 Disallow: /articles/template.html
 
-Sitemap: https://tools.adekunle.space/sitemap.xml
+Sitemap: https://toolbench.adekunle.space/sitemap.xml
